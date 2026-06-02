@@ -192,16 +192,17 @@ Já tive contato com:
 ## 🌐 Conecte-se Comigo
 
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-(https://github.com/SEU-USUARIO-AQUI)
+(https://github.com/SamueldMMC)
 
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
-(https://linkedin.com/in/SEU-USUARIO-AQUI)
+(https://www.linkedin.com/in/samuel-de-miranda-moreira-castro-471837392/)
+
 
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
-(https://tryhackme.com/p/SEU-USUARIO-AQUI)
+(https://tryhackme.com/p/samueldmmc)
 
 ![Monkeytype](https://img.shields.io/badge/⌨️_Monkeytype-212121?style=for-the-badge&logoColor=ffbb00)
-(https://monkeytype.com/profile/SEU-USUARIO-AQUI)
+(https://monkeytype.com/profile/SammyTyping)
 
 ---
 
